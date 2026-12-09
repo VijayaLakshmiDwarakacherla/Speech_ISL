@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ISL Signer Cross-Verification UI</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #1e293b;
+      --panel-2: #162032;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --green: #22c55e;
+      --amber: #f59e0b;
+      --red: #ef4444;
+      --purple: #a78bfa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 24px 18px 48px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.45rem;
+      letter-spacing: -0.01em;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 2px;
+    }
+    .status-pill {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .status-pill strong { color: var(--green); }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+    label {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    textarea, input[type="text"], select {
+      width: 100%;
+      background: var(--panel-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 13px;
+      font-size: 1rem;
+      font-family: inherit;
+    }
+    textarea:focus, input:focus, select:focus {
+      outline: 2px solid var(--accent);
+      border-color: transparent;
+    }
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin-top: 12px;
+    }
+    .control-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .control-item select {
+      width: auto;
+      padding: 7px 10px;
+      font-size: 0.9rem;
+    }
+    .btn {
+      border: none;
+      border-radius: 10px;
+      padding: 10px 16px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.15s ease, transform 0.05s ease;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-primary { background: var(--accent); color: #082f49; }
+    .btn-secondary { background: #334155; color: var(--text); }
+    .btn-approve { background: var(--green); color: #052e16; }
+    .btn-correct { background: var(--amber); color: #451a03; }
+    .btn-reject { background: var(--red); color: #fef2f2; }
+    .spacer { flex: 1; }
+
+    .gloss-stage {
+      background: #0b1220;
+      border: 2px solid #1d4ed8;
+      border-radius: 14px;
+      padding: 20px;
+      min-height: 92px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin: 10px 0 14px;
+    }
+    .sign-token {
+      background: #1e3a8a;
+      color: #eff6ff;
+      border: 1px solid #3b82f6;
+      border-radius: 10px;
+      padding: 10px 16px;
+      font-size: 1.3rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+    .marker-token {
+      background: #4c1d95;
+      color: #f3e8ff;
+      border: 1px solid var(--purple);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 0.95rem;
+      font-weight: 700;
+    }
+    .placeholder {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .meta-box {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.88rem;
+    }
+    .meta-box .k {
+      color: var(--muted);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 4px;
+    }
+    .meta-box .v {
+      word-break: break-word;
+    }
+    .verify-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 10px;
+    }
+    @media (max-width: 720px) {
+      .verify-grid { grid-template-columns: 1fr; }
+    }
+    .verify-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+      align-items: center;
+    }
+    .toast {
+      margin-left: auto;
+      font-size: 0.9rem;
+      color: var(--green);
+      font-weight: 600;
+    }
+    .stats-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+      font-size: 0.85rem;
+    }
+    .stat-badge {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 5px 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th { color: var(--muted); font-weight: 600; }
+    .tag {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+    .tag-APPROVED { background: rgba(34,197,94,0.18); color: #4ade80; }
+    .tag-CORRECTED { background: rgba(245,158,11,0.18); color: #fbbf24; }
+    .tag-REJECTED { background: rgba(239,68,68,0.18); color: #f87171; }
+    details { margin-top: 12px; }
+    summary { cursor: pointer; color: var(--accent); font-size: 0.88rem; }
+    pre {
+      background: #0b1220;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px;
+      overflow-x: auto;
+      font-size: 0.82rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Indian Sign Language (ISL) Cross-Verification UI</h1>
+        <div class="subtitle">Enter English speech/text, inspect the generated ISL gloss, and approve or correct for Deaf signer verification.</div>
+      </div>
+      <div class="status-pill" id="modelStatus">Loading model status...</div>
+    </header>
+
+    <!-- Input Card -->
+    <section class="card">
+      <label for="englishInput">Natural Language Input (English / ASR Transcript)</label>
+      <textarea id="englishInput" rows="2" placeholder="Type an English sentence, e.g. My friends said we would send the email."></textarea>
+
+      <div class="controls-row">
+        <button class="btn btn-primary" id="translateBtn">Translate to ISL</button>
+        <button class="btn btn-secondary" id="nextSampleBtn" title="Step through sample & test sentences">Next Sample Sentence</button>
+
+        <div class="control-item">
+          <span>Mode:</span>
+          <select id="modeSelect">
+            <option value="hybrid" selected>Hybrid (FLAN-T5 + Rules)</option>
+            <option value="neural">Neural Only (FLAN-T5)</option>
+            <option value="rule">Rule Engine Only</option>
+          </select>
+        </div>
+
+        <label class="control-item" style="margin:0; cursor:pointer;">
+          <input type="checkbox" id="asrToggle" />
+          <span>ASR Cleanup</span>
+        </label>
+        <span class="spacer"></span>
+        <span style="font-size:0.8rem; color:var(--muted);">Tip: Ctrl + Enter to translate</span>
+      </div>
+    </section>
+
+    <!-- Output + Verification Card -->
+    <section class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+        <label style="margin:0;">ISL Signing Gloss Sequence</label>
+        <span id="backendBadge" style="font-size:0.82rem; color:var(--muted);"></span>
+      </div>
+
+      <div class="gloss-stage" id="glossStage">
+        <span class="placeholder">Your ISL gloss tokens will appear here for signer review.</span>
+      </div>
+
+      <div class="meta-grid">
+        <div class="meta-box">
+          <div class="k">Rule Engine Comparison</div>
+          <div class="v" id="ruleGlossBox">—</div>
+        </div>
+        <div class="meta-box">
+          <div class="k">Expected Semantic Features</div>
+          <div class="v" id="featuresBox">—</div>
+        </div>
+        <div class="meta-box">
+          <div class="k">Detected Issues / Notes</div>
+          <div class="v" id="issuesBox">—</div>
+        </div>
+      </div>
+
+      <details>
+        <summary>View Structured Avatar JSON Payload</summary>
+        <pre id="avatarJsonBox">{}</pre>
+      </details>
+
+      <hr style="border:0; border-top:1px solid var(--border); margin:18px 0;" />
+
+      <label>Signer Cross-Verification</label>
+      <div class="verify-grid">
+        <div>
+          <label for="correctedGloss">Corrected ISL Gloss (edit if model gloss needs adjustment)</label>
+          <input type="text" id="correctedGloss" placeholder="e.g. MY FRIEND SAY PAST WE EMAIL SEND FUTURE" />
+        </div>
+        <div>
+          <label for="signerId">Signer / Reviewer ID</label>
+          <input type="text" id="signerId" placeholder="signer_1" />
+        </div>
+      </div>
+      <div style="margin-top:10px;">
+        <label for="verifyNotes">Non-manual / Grammar Notes (optional)</label>
+        <input type="text" id="verifyNotes" placeholder="e.g. Raise eyebrows on question; sign TIME first" />
+      </div>
+
+      <div class="verify-actions">
+        <button class="btn btn-approve" id="approveBtn" disabled>Approve Model Output</button>
+        <button class="btn btn-correct" id="correctBtn" disabled>Save Corrected Gloss</button>
+        <button class="btn btn-reject" id="rejectBtn" disabled>Flag / Reject</button>
+        <span class="toast" id="verifyToast"></span>
+      </div>
+    </section>
+
+    <!-- Verification Log -->
+    <section class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+        <label style="margin:0;">Saved Signer Verifications (data/signer_verified.jsonl)</label>
+        <div class="stats-bar" id="statsBar" style="margin:0;"></div>
+      </div>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>Status</th>
+              <th>English</th>
+              <th>Model Gloss</th>
+              <th>Verified ISL Gloss</th>
+              <th>Signer & Notes</th>
+            </tr>
+          </thead>
+          <tbody id="reviewsBody">
+            <tr><td colspan="5" style="color:var(--muted);">No verifications saved yet.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const englishInput = document.getElementById("englishInput");
+    const translateBtn = document.getElementById("translateBtn");
+    const nextSampleBtn = document.getElementById("nextSampleBtn");
+    const modeSelect = document.getElementById("modeSelect");
+    const asrToggle = document.getElementById("asrToggle");
+    const glossStage = document.getElementById("glossStage");
+    const backendBadge = document.getElementById("backendBadge");
+    const ruleGlossBox = document.getElementById("ruleGlossBox");
+    const featuresBox = document.getElementById("featuresBox");
+    const issuesBox = document.getElementById("issuesBox");
+    const avatarJsonBox = document.getElementById("avatarJsonBox");
+    const correctedGloss = document.getElementById("correctedGloss");
+    const signerIdInput = document.getElementById("signerId");
+    const verifyNotes = document.getElementById("verifyNotes");
+    const approveBtn = document.getElementById("approveBtn");
+    const correctBtn = document.getElementById("correctBtn");
+    const rejectBtn = document.getElementById("rejectBtn");
+    const verifyToast = document.getElementById("verifyToast");
+    const modelStatus = document.getElementById("modelStatus");
+    const statsBar = document.getElementById("statsBar");
+    const reviewsBody = document.getElementById("reviewsBody");
+
+    let currentTranslation = null;
+    let samples = [];
+    let sampleIndex = 0;
+
+    signerIdInput.value = localStorage.getItem("isl_signer_id") || "signer_1";
+    signerIdInput.addEventListener("change", () => {
+      localStorage.setItem("isl_signer_id", signerIdInput.value.trim() || "signer_1");
+    });
+
+    async function loadHealth() {
+      try {
+        const res = await fetch("/api/health");
+        const data = await res.json();
+        if (data.checkpoint_loaded) {
+          const bleu = data.training_metrics?.best_val_bleu;
+          modelStatus.innerHTML = `Model: <strong>FLAN-T5 Loaded</strong>` + (bleu ? ` (Val BLEU ${bleu})` : "");
+        } else {
+          modelStatus.innerHTML = `Model: <strong style="color:var(--amber)">Rule Engine Only</strong>`;
+        }
+      } catch {
+        modelStatus.textContent = "Server offline";
+      }
+    }
+
+    async function loadSamples() {
+      try {
+        const res = await fetch("/api/samples");
+        const data = await res.json();
+        samples = data.samples || [];
+      } catch {
+        samples = [];
+      }
+    }
+
+    function renderGloss(data) {
+      currentTranslation = data;
+      glossStage.innerHTML = "";
+      if (!data.gloss_tokens || data.gloss_tokens.length === 0) {
+        glossStage.innerHTML = '<span class="placeholder">No gloss tokens produced.</span>';
+      } else {
+        for (const tok of data.gloss_tokens) {
+          const span = document.createElement("span");
+          const isMarker = tok.startsWith("[") && tok.endsWith("]");
+          span.className = isMarker ? "marker-token" : "sign-token";
+          span.textContent = tok;
+          glossStage.appendChild(span);
+        }
+      }
+
+      backendBadge.textContent = `Backend: ${data.backend}` + (data.matches_rule ? " (matches rule engine)" : " (differs from rule engine)");
+      ruleGlossBox.textContent = data.rule_gloss || "—";
+      featuresBox.textContent = data.expected_features || "—";
+      issuesBox.textContent = (data.actual_issues && data.actual_issues.length) ? data.actual_issues.join("; ") : "None";
+      avatarJsonBox.textContent = JSON.stringify(data.avatar_payload || {}, null, 2);
+
+      correctedGloss.value = data.isl_gloss || "";
+      approveBtn.disabled = false;
+      correctBtn.disabled = false;
+      rejectBtn.disabled = false;
+      verifyToast.textContent = "";
+    }
+
+    async function doTranslate() {
+      const text = englishInput.value.trim();
+      if (!text) return;
+      translateBtn.disabled = true;
+      translateBtn.textContent = "Translating...";
+      try {
+        const res = await fetch("/api/translate", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            text,
+            mode: modeSelect.value,
+            asr: asrToggle.checked,
+          }),
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          alert(data.error || "Translation failed");
+          return;
+        }
+        renderGloss(data);
+      } finally {
+        translateBtn.disabled = false;
+        translateBtn.textContent = "Translate to ISL";
+      }
+    }
+
+    async function submitVerification(status) {
+      if (!currentTranslation) return;
+      const body = {
+        english: currentTranslation.source_text,
+        model_gloss: currentTranslation.isl_gloss,
+        model_backend: currentTranslation.backend,
+        corrected_gloss: correctedGloss.value.trim(),
+        non_manual_features: currentTranslation.non_manual_markers || [],
+        signer_id: signerIdInput.value.trim() || "signer_1",
+        notes: verifyNotes.value.trim(),
+        expected_features: currentTranslation.expected_features || "",
+        review_status: status,
+      };
+      const res = await fetch("/api/verify", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(body),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        alert(data.error || "Failed to save verification");
+        return;
+      }
+      verifyNotes.value = "";
+      verifyToast.textContent = `Saved as ${status}`;
+      renderReviews(data);
+    }
+
+    function renderReviews(data) {
+      const c = data.counts || { APPROVED: 0, CORRECTED: 0, REJECTED: 0, TOTAL: 0 };
+      statsBar.innerHTML = `
+        <span class="stat-badge">Total: <strong>${c.TOTAL}</strong></span>
+        <span class="stat-badge" style="color:#4ade80">Approved: <strong>${c.APPROVED}</strong></span>
+        <span class="stat-badge" style="color:#fbbf24">Corrected: <strong>${c.CORRECTED}</strong></span>
+        <span class="stat-badge" style="color:#f87171">Rejected: <strong>${c.REJECTED}</strong></span>
+      `;
+      const rows = data.reviews || [];
+      if (rows.length === 0) {
+        reviewsBody.innerHTML = '<tr><td colspan="5" style="color:var(--muted);">No verifications saved yet.</td></tr>';
+        return;
+      }
+      reviewsBody.innerHTML = "";
+      for (const r of rows) {
+        const st = r.metadata?.review_status || "APPROVED";
+        const signer = r.metadata?.signer_id || "signer_1";
+        const notes = r.isl_annotation?.notes || "";
+        const verified = r.isl_annotation?.isl_gloss || "—";
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td><span class="tag tag-${st}">${st}</span></td>
+          <td>${escapeHtml(r.english || "")}</td>
+          <td><code>${escapeHtml(r.model_gloss || "")}</code></td>
+          <td><strong><code>${escapeHtml(verified)}</code></strong></td>
+          <td>${escapeHtml(signer)}${notes ? `<br><span style="color:var(--muted)">${escapeHtml(notes)}</span>` : ""}</td>
+        `;
+        reviewsBody.appendChild(tr);
+      }
+    }
+
+    function escapeHtml(s) {
+      return s.replace(/[&<>"']/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+    }
+
+    async function loadReviews() {
+      try {
+        const res = await fetch("/api/reviews");
+        renderReviews(await res.json());
+      } catch {}
+    }
+
+    translateBtn.addEventListener("click", doTranslate);
+    englishInput.addEventListener("keydown", (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key === "Enter") {
+        e.preventDefault();
+        doTranslate();
+      }
+    });
+    nextSampleBtn.addEventListener("click", () => {
+      if (!samples.length) return;
+      const item = samples[sampleIndex % samples.length];
+      sampleIndex += 1;
+      englishInput.value = item.english;
+      doTranslate();
+    });
+
+    approveBtn.addEventListener("click", () => submitVerification("APPROVED"));
+    correctBtn.addEventListener("click", () => submitVerification("CORRECTED"));
+    rejectBtn.addEventListener("click", () => submitVerification("REJECTED"));
+
+    loadHealth();
+    loadSamples();
+    loadReviews();
+  </script>
+</body>
+</html>

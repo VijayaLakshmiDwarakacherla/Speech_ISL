@@ -1,0 +1,237 @@
+{"id": "syn_00946", "english": "My brother is closing the window.", "isl_gloss": "MY BROTHER WINDOW CLOSE", "category": "sov_continuous", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00345", "english": "My mother is fine.", "isl_gloss": "MY MOTHER FINE", "category": "copula", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01464", "english": "My father is cleaning the room.", "isl_gloss": "MY FATHER ROOM CLEAN", "category": "sov_continuous", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02217", "english": "My brother should watch television.", "isl_gloss": "MY BROTHER TELEVISION WATCH SHOULD", "category": "modal", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00257", "english": "Please clean the house.", "isl_gloss": "PLEASE HOUSE CLEAN [IMP]", "category": "imperative", "source_type": "synthetic", "non_manual_markers": ["[IMP]"]}
+{"id": "syn_01890", "english": "What are we watching?", "isl_gloss": "WE WATCH WHAT [WH]", "category": "wh_question", "source_type": "synthetic", "non_manual_markers": ["[WH]"]}
+{"id": "syn_00588", "english": "Why are we thirsty?", "isl_gloss": "WE THIRSTY WHY [WH]", "category": "wh_question", "source_type": "synthetic", "non_manual_markers": ["[WH]"]}
+{"id": "syn_00430", "english": "He cooks rice.", "isl_gloss": "HE RICE COOK", "category": "sov_present", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01815", "english": "I will watch television.", "isl_gloss": "I TELEVISION WATCH FUTURE", "category": "sov_future", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00301", "english": "You are not late.", "isl_gloss": "YOU LATE NOT [NEG]", "category": "copula_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_00444", "english": "They opened the bag.", "isl_gloss": "THEY BAG OPEN PAST", "category": "sov_past", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00900", "english": "We need to eat an apple.", "isl_gloss": "WE APPLE EAT NEED", "category": "infinitive", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02113", "english": "My brother went to home last week.", "isl_gloss": "PAST WEEK MY BROTHER HOME GO", "category": "time_sov", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00826", "english": "What do you write?", "isl_gloss": "YOU WRITE WHAT [WH]", "category": "wh_question", "source_type": "synthetic", "non_manual_markers": ["[WH]"]}
+{"id": "syn_00821", "english": "I will need medicine.", "isl_gloss": "I MEDICINE NEED FUTURE", "category": "sov_future", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00314", "english": "Do they open the window?", "isl_gloss": "THEY WINDOW OPEN [YNQ]", "category": "ynq", "source_type": "synthetic", "non_manual_markers": ["[YNQ]"]}
+{"id": "syn_01978", "english": "They need to drink coffee.", "isl_gloss": "THEY COFFEE DRINK NEED", "category": "infinitive", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01271", "english": "My father uses a computer.", "isl_gloss": "MY FATHER COMPUTER USE", "category": "sov_present", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02333", "english": "She will learn sign language.", "isl_gloss": "SHE SIGN LANGUAGE LEARN FUTURE", "category": "sov_future", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01016", "english": "We are eating bread.", "isl_gloss": "WE BREAD EAT", "category": "sov_continuous", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01412", "english": "The bottle is inside the house.", "isl_gloss": "BOTTLE HOUSE INSIDE", "category": "spatial", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01326", "english": "We ate ice cream.", "isl_gloss": "WE ICE-CREAM EAT PAST", "category": "sov_past", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01810", "english": "I like to eat rice.", "isl_gloss": "I RICE EAT LIKE", "category": "infinitive", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00608", "english": "He cannot watch television.", "isl_gloss": "HE TELEVISION WATCH CAN NOT [NEG]", "category": "modal_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_02092", "english": "They cannot buy a ticket.", "isl_gloss": "THEY TICKET BUY CAN NOT [NEG]", "category": "modal_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_01729", "english": "My mother does not write an email.", "isl_gloss": "MY MOTHER EMAIL WRITE NOT [NEG]", "category": "negation", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_00001", "english": "My mother is not thirsty.", "isl_gloss": "MY MOTHER THIRSTY NOT [NEG]", "category": "copula_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_02267", "english": "I went to the office last night.", "isl_gloss": "YESTERDAY NIGHT I OFFICE GO", "category": "time_sov", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00417", "english": "I will go to college next month.", "isl_gloss": "NEXT MONTH I COLLEGE GO", "category": "time_sov", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00236", "english": "The phone is inside the chair.", "isl_gloss": "PHONE CHAIR INSIDE", "category": "spatial", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01954", "english": "My sister is reading the newspaper.", "isl_gloss": "MY SISTER NEWSPAPER READ", "category": "sov_continuous", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00856", "english": "The student is hungry.", "isl_gloss": "STUDENT HUNGRY", "category": "copula", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01781", "english": "I am not sick.", "isl_gloss": "I SICK NOT [NEG]", "category": "copula_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_00381", "english": "We do not drink tea.", "isl_gloss": "WE TEA DRINK NOT [NEG]", "category": "negation", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_00343", "english": "Where is hospital?", "isl_gloss": "HOSPITAL WHERE [WH]", "category": "wh_question", "source_type": "synthetic", "non_manual_markers": ["[WH]"]}
+{"id": "syn_00586", "english": "The cat is behind the table.", "isl_gloss": "CAT TABLE BEHIND", "category": "spatial", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02061", "english": "You are not thirsty.", "isl_gloss": "YOU THIRSTY NOT [NEG]", "category": "copula_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_00480", "english": "My friend likes to buy clothes.", "isl_gloss": "MY FRIEND CLOTH BUY LIKE", "category": "infinitive", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02043", "english": "My friend will go to the market next month.", "isl_gloss": "NEXT MONTH MY FRIEND MARKET GO", "category": "time_sov", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01604", "english": "I am using the internet.", "isl_gloss": "I INTERNET USE", "category": "sov_continuous", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02129", "english": "Does the doctor open the door?", "isl_gloss": "DOCTOR DOOR OPEN [YNQ]", "category": "ynq", "source_type": "synthetic", "non_manual_markers": ["[YNQ]"]}
+{"id": "syn_02322", "english": "The key is inside the house.", "isl_gloss": "KEY HOUSE INSIDE", "category": "spatial", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01179", "english": "The doctor is not fine.", "isl_gloss": "DOCTOR FINE NOT [NEG]", "category": "copula_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_01297", "english": "You will buy clothes.", "isl_gloss": "YOU CLOTH BUY FUTURE", "category": "sov_future", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01919", "english": "Do we eat an apple?", "isl_gloss": "WE APPLE EAT [YNQ]", "category": "ynq", "source_type": "synthetic", "non_manual_markers": ["[YNQ]"]}
+{"id": "syn_01916", "english": "The cat is inside the bag.", "isl_gloss": "CAT BAG INSIDE", "category": "spatial", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01484", "english": "Where is the market?", "isl_gloss": "MARKET WHERE [WH]", "category": "wh_question", "source_type": "synthetic", "non_manual_markers": ["[WH]"]}
+{"id": "syn_01775", "english": "The doctor drinks tea.", "isl_gloss": "DOCTOR TEA DRINK", "category": "sov_present", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00044", "english": "Does my mother like mangoes?", "isl_gloss": "MY MOTHER MANGO LIKE [YNQ]", "category": "ynq", "source_type": "synthetic", "non_manual_markers": ["[YNQ]"]}
+{"id": "syn_01336", "english": "My friend cannot clean the table.", "isl_gloss": "MY FRIEND TABLE CLEAN CAN NOT [NEG]", "category": "modal_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_00103", "english": "What do they read?", "isl_gloss": "THEY READ WHAT [WH]", "category": "wh_question", "source_type": "synthetic", "non_manual_markers": ["[WH]"]}
+{"id": "syn_01830", "english": "My mother opened the bag.", "isl_gloss": "MY MOTHER BAG OPEN PAST", "category": "sov_past", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02087", "english": "Does my sister open the bag?", "isl_gloss": "MY SISTER BAG OPEN [YNQ]", "category": "ynq", "source_type": "synthetic", "non_manual_markers": ["[YNQ]"]}
+{"id": "syn_02051", "english": "They do not like coffee.", "isl_gloss": "THEY COFFEE LIKE NOT [NEG]", "category": "negation", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_01005", "english": "My mother likes tea.", "isl_gloss": "MY MOTHER TEA LIKE", "category": "sov_present", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00594", "english": "My brother cannot watch television.", "isl_gloss": "MY BROTHER TELEVISION WATCH CAN NOT [NEG]", "category": "modal_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_01352", "english": "The doctor is buying vegetables.", "isl_gloss": "DOCTOR VEGETABLE BUY", "category": "sov_continuous", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00012", "english": "I am going to college now.", "isl_gloss": "NOW I COLLEGE GO", "category": "time_sov", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01754", "english": "She wants to watch a movie.", "isl_gloss": "SHE MOVIE WATCH WANT", "category": "infinitive", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01057", "english": "The student does not learn English.", "isl_gloss": "STUDENT ENGLISH LEARN NOT [NEG]", "category": "negation", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_00532", "english": "What does he cook?", "isl_gloss": "HE COOK WHAT [WH]", "category": "wh_question", "source_type": "synthetic", "non_manual_markers": ["[WH]"]}
+{"id": "syn_01839", "english": "My brother must drink water.", "isl_gloss": "MY BROTHER WATER DRINK MUST", "category": "modal", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00378", "english": "My friend likes to eat rice.", "isl_gloss": "MY FRIEND RICE EAT LIKE", "category": "infinitive", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01483", "english": "My sister goes to the bank every day.", "isl_gloss": "EVERYDAY MY SISTER BANK GO", "category": "time_sov", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00128", "english": "She will need water.", "isl_gloss": "SHE WATER NEED FUTURE", "category": "sov_future", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00855", "english": "Does the teacher write a letter?", "isl_gloss": "TEACHER LETTER WRITE [YNQ]", "category": "ynq", "source_type": "synthetic", "non_manual_markers": ["[YNQ]"]}
+{"id": "syn_01126", "english": "My brother cannot watch cricket.", "isl_gloss": "MY BROTHER CRICKET WATCH CAN NOT [NEG]", "category": "modal_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_01732", "english": "My father learned music.", "isl_gloss": "MY FATHER MUSIC LEARN PAST", "category": "sov_past", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00414", "english": "She ate dinner.", "isl_gloss": "SHE DINNER EAT PAST", "category": "sov_past", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01921", "english": "He is not tired.", "isl_gloss": "HE TIRED NOT [NEG]", "category": "copula_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_00803", "english": "My friend should buy a ticket.", "isl_gloss": "MY FRIEND TICKET BUY SHOULD", "category": "modal", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00786", "english": "The teacher is thirsty.", "isl_gloss": "TEACHER THIRSTY", "category": "copula", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00425", "english": "I cannot eat bread.", "isl_gloss": "I BREAD EAT CAN NOT [NEG]", "category": "modal_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_01059", "english": "The doctor will clean the car.", "isl_gloss": "DOCTOR CAR CLEAN FUTURE", "category": "sov_future", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01605", "english": "You will need money.", "isl_gloss": "YOU MONEY NEED FUTURE", "category": "sov_future", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02190", "english": "You cannot write a letter.", "isl_gloss": "YOU LETTER WRITE CAN NOT [NEG]", "category": "modal_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_00527", "english": "My sister will eat ice cream.", "isl_gloss": "MY SISTER ICE-CREAM EAT FUTURE", "category": "sov_future", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01111", "english": "We should read a letter.", "isl_gloss": "WE LETTER READ SHOULD", "category": "modal", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02009", "english": "My friend does not use a computer.", "isl_gloss": "MY FRIEND COMPUTER USE NOT [NEG]", "category": "negation", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_00478", "english": "They are very tired.", "isl_gloss": "THEY VERY TIRED", "category": "copula", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02102", "english": "She is very ready.", "isl_gloss": "SHE VERY READY", "category": "copula", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02300", "english": "You like to drink water.", "isl_gloss": "YOU WATER DRINK LIKE", "category": "infinitive", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01197", "english": "We do not need money.", "isl_gloss": "WE MONEY NEED NOT [NEG]", "category": "negation", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_00885", "english": "My mother is not happy.", "isl_gloss": "MY MOTHER HAPPY NOT [NEG]", "category": "copula_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_00061", "english": "I am not late.", "isl_gloss": "I LATE NOT [NEG]", "category": "copula_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_01551", "english": "My mother watches cricket.", "isl_gloss": "MY MOTHER CRICKET WATCH", "category": "sov_present", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00204", "english": "The teacher drank juice.", "isl_gloss": "TEACHER JUICE DRINK PAST", "category": "sov_past", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01143", "english": "We will learn sign language.", "isl_gloss": "WE SIGN LANGUAGE LEARN FUTURE", "category": "sov_future", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00637", "english": "We do not need rest.", "isl_gloss": "WE REST NEED NOT [NEG]", "category": "negation", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_00758", "english": "My friend is very sick.", "isl_gloss": "MY FRIEND VERY SICK", "category": "copula", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00395", "english": "My brother cannot eat rice.", "isl_gloss": "MY BROTHER RICE EAT CAN NOT [NEG]", "category": "modal_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_01934", "english": "We are hungry.", "isl_gloss": "WE HUNGRY", "category": "copula", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00746", "english": "You like to eat an apple.", "isl_gloss": "YOU APPLE EAT LIKE", "category": "infinitive", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00421", "english": "You are not early.", "isl_gloss": "YOU EARLY NOT [NEG]", "category": "copula_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_00249", "english": "We opened the book.", "isl_gloss": "WE BOOK OPEN PAST", "category": "sov_past", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02152", "english": "My sister ate lunch.", "isl_gloss": "MY SISTER LUNCH EAT PAST", "category": "sov_past", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00732", "english": "I want to read a letter.", "isl_gloss": "I LETTER READ WANT", "category": "infinitive", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00064", "english": "You can write an email.", "isl_gloss": "YOU EMAIL WRITE CAN", "category": "modal", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01013", "english": "He must read a letter.", "isl_gloss": "HE LETTER READ MUST", "category": "modal", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01914", "english": "You opened the window.", "isl_gloss": "YOU WINDOW OPEN PAST", "category": "sov_past", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01523", "english": "We like music.", "isl_gloss": "WE MUSIC LIKE", "category": "sov_present", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00382", "english": "He is drinking tea.", "isl_gloss": "HE TEA DRINK", "category": "sov_continuous", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01634", "english": "My mother used a mobile phone.", "isl_gloss": "MY MOTHER MOBILE PHONE USE PAST", "category": "sov_past", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00976", "english": "She cleaned the table.", "isl_gloss": "SHE TABLE CLEAN PAST", "category": "sov_past", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01681", "english": "Does my father buy a phone?", "isl_gloss": "MY FATHER PHONE BUY [YNQ]", "category": "ynq", "source_type": "synthetic", "non_manual_markers": ["[YNQ]"]}
+{"id": "syn_00186", "english": "The teacher does not write an email.", "isl_gloss": "TEACHER EMAIL WRITE NOT [NEG]", "category": "negation", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_01009", "english": "Does the student use the internet?", "isl_gloss": "STUDENT INTERNET USE [YNQ]", "category": "ynq", "source_type": "synthetic", "non_manual_markers": ["[YNQ]"]}
+{"id": "syn_00550", "english": "My brother wants to watch a movie.", "isl_gloss": "MY BROTHER MOVIE WATCH WANT", "category": "infinitive", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00319", "english": "She should eat bread.", "isl_gloss": "SHE BREAD EAT SHOULD", "category": "modal", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02321", "english": "She learns Hindi.", "isl_gloss": "SHE HINDI LEARN", "category": "sov_present", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00849", "english": "We will open the bag.", "isl_gloss": "WE BAG OPEN FUTURE", "category": "sov_future", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00910", "english": "Why is she sad?", "isl_gloss": "SHE SAD WHY [WH]", "category": "wh_question", "source_type": "synthetic", "non_manual_markers": ["[WH]"]}
+{"id": "syn_00968", "english": "My mother is busy.", "isl_gloss": "MY MOTHER BUSY", "category": "copula", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00771", "english": "Does my father eat breakfast?", "isl_gloss": "MY FATHER BREAKFAST EAT [YNQ]", "category": "ynq", "source_type": "synthetic", "non_manual_markers": ["[YNQ]"]}
+{"id": "syn_00363", "english": "She wants to buy vegetables.", "isl_gloss": "SHE VEGETABLE BUY WANT", "category": "infinitive", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00848", "english": "You are eating dinner.", "isl_gloss": "YOU DINNER EAT", "category": "sov_continuous", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00873", "english": "They should drink tea.", "isl_gloss": "THEY TEA DRINK SHOULD", "category": "modal", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01222", "english": "They like to buy vegetables.", "isl_gloss": "THEY VEGETABLE BUY LIKE", "category": "infinitive", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01660", "english": "My mother is drinking milk.", "isl_gloss": "MY MOTHER MILK DRINK", "category": "sov_continuous", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00075", "english": "I am thirsty.", "isl_gloss": "I THIRSTY", "category": "copula", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00790", "english": "They cannot drink coffee.", "isl_gloss": "THEY COFFEE DRINK CAN NOT [NEG]", "category": "modal_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_01819", "english": "They will go to the airport next month.", "isl_gloss": "NEXT MONTH THEY AIRPORT GO", "category": "time_sov", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01714", "english": "They cannot read a book.", "isl_gloss": "THEY BOOK READ CAN NOT [NEG]", "category": "modal_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_02072", "english": "What does he buy?", "isl_gloss": "HE BUY WHAT [WH]", "category": "wh_question", "source_type": "synthetic", "non_manual_markers": ["[WH]"]}
+{"id": "syn_01699", "english": "He should cook dinner.", "isl_gloss": "HE DINNER COOK SHOULD", "category": "modal", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00778", "english": "They are liking music.", "isl_gloss": "THEY MUSIC LIKE", "category": "sov_continuous", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00839", "english": "My brother will go to the train station next month.", "isl_gloss": "NEXT MONTH MY BROTHER TRAIN STATION GO", "category": "time_sov", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00526", "english": "We are opening the door.", "isl_gloss": "WE DOOR OPEN", "category": "sov_continuous", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01195", "english": "He can clean the room.", "isl_gloss": "HE ROOM CLEAN CAN", "category": "modal", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01873", "english": "My friend needs water.", "isl_gloss": "MY FRIEND WATER NEED", "category": "sov_present", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01648", "english": "My sister cooked food.", "isl_gloss": "MY SISTER FOOD COOK PAST", "category": "sov_past", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02162", "english": "She cannot eat an apple.", "isl_gloss": "SHE APPLE EAT CAN NOT [NEG]", "category": "modal_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_00523", "english": "I should clean the table.", "isl_gloss": "I TABLE CLEAN SHOULD", "category": "modal", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01274", "english": "What is my brother writing?", "isl_gloss": "MY BROTHER WRITE WHAT [WH]", "category": "wh_question", "source_type": "synthetic", "non_manual_markers": ["[WH]"]}
+{"id": "syn_02207", "english": "I will help the child.", "isl_gloss": "I CHILD HELP FUTURE", "category": "sov_future", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00283", "english": "Why is he thirsty?", "isl_gloss": "HE THIRSTY WHY [WH]", "category": "wh_question", "source_type": "synthetic", "non_manual_markers": ["[WH]"]}
+{"id": "syn_00605", "english": "She is not tired.", "isl_gloss": "SHE TIRED NOT [NEG]", "category": "copula_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_00045", "english": "You are very fine.", "isl_gloss": "YOU VERY FINE", "category": "copula", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00372", "english": "My mother went to home last night.", "isl_gloss": "YESTERDAY NIGHT MY MOTHER HOME GO", "category": "time_sov", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01579", "english": "The teacher helps me.", "isl_gloss": "TEACHER I HELP", "category": "sov_present", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02160", "english": "We need to read a book.", "isl_gloss": "WE BOOK READ NEED", "category": "infinitive", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01536", "english": "They opened the book.", "isl_gloss": "THEY BOOK OPEN PAST", "category": "sov_past", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00933", "english": "My mother will eat bread.", "isl_gloss": "MY MOTHER BREAD EAT FUTURE", "category": "sov_future", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00486", "english": "The teacher cooked rice.", "isl_gloss": "TEACHER RICE COOK PAST", "category": "sov_past", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02173", "english": "The doctor is not busy.", "isl_gloss": "DOCTOR BUSY NOT [NEG]", "category": "copula_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_01401", "english": "Do I buy a phone?", "isl_gloss": "I PHONE BUY [YNQ]", "category": "ynq", "source_type": "synthetic", "non_manual_markers": ["[YNQ]"]}
+{"id": "syn_00942", "english": "He wants to read a letter.", "isl_gloss": "HE LETTER READ WANT", "category": "infinitive", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02211", "english": "They will go to school next month.", "isl_gloss": "NEXT MONTH THEY SCHOOL GO", "category": "time_sov", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01638", "english": "What does my friend drink?", "isl_gloss": "MY FRIEND DRINK WHAT [WH]", "category": "wh_question", "source_type": "synthetic", "non_manual_markers": ["[WH]"]}
+{"id": "syn_01230", "english": "The bottle is on the box.", "isl_gloss": "BOTTLE BOX ON", "category": "spatial", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00445", "english": "The student reads a letter.", "isl_gloss": "STUDENT LETTER READ", "category": "sov_present", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00285", "english": "My friend is very tired.", "isl_gloss": "MY FRIEND VERY TIRED", "category": "copula", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02303", "english": "My brother does not use a computer.", "isl_gloss": "MY BROTHER COMPUTER USE NOT [NEG]", "category": "negation", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_00368", "english": "My friend will close the window.", "isl_gloss": "MY FRIEND WINDOW CLOSE FUTURE", "category": "sov_future", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00705", "english": "I should watch television.", "isl_gloss": "I TELEVISION WATCH SHOULD", "category": "modal", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01736", "english": "What does he read?", "isl_gloss": "HE READ WHAT [WH]", "category": "wh_question", "source_type": "synthetic", "non_manual_markers": ["[WH]"]}
+{"id": "syn_02218", "english": "You cannot drink coffee.", "isl_gloss": "YOU COFFEE DRINK CAN NOT [NEG]", "category": "modal_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_01319", "english": "I am not hungry.", "isl_gloss": "I HUNGRY NOT [NEG]", "category": "copula_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_00132", "english": "We will go to Delhi next week.", "isl_gloss": "NEXT WEEK WE DELHI GO", "category": "time_sov", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01498", "english": "Why are we busy?", "isl_gloss": "WE BUSY WHY [WH]", "category": "wh_question", "source_type": "synthetic", "non_manual_markers": ["[WH]"]}
+{"id": "syn_00149", "english": "Do you watch the news?", "isl_gloss": "YOU NEWS WATCH [YNQ]", "category": "ynq", "source_type": "synthetic", "non_manual_markers": ["[YNQ]"]}
+{"id": "syn_00060", "english": "I am ready.", "isl_gloss": "I READY", "category": "copula", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00139", "english": "We should drink coffee.", "isl_gloss": "WE COFFEE DRINK SHOULD", "category": "modal", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00630", "english": "What does she drink?", "isl_gloss": "SHE DRINK WHAT [WH]", "category": "wh_question", "source_type": "synthetic", "non_manual_markers": ["[WH]"]}
+{"id": "syn_01903", "english": "We will go to the train station next month.", "isl_gloss": "NEXT MONTH WE TRAIN STATION GO", "category": "time_sov", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00408", "english": "My friend wants to write a book.", "isl_gloss": "MY FRIEND BOOK WRITE WANT", "category": "infinitive", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00216", "english": "My friend does not eat bread.", "isl_gloss": "MY FRIEND BREAD EAT NOT [NEG]", "category": "negation", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_01632", "english": "I am liking cricket.", "isl_gloss": "I CRICKET LIKE", "category": "sov_continuous", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01034", "english": "The cat is inside the room.", "isl_gloss": "CAT ROOM INSIDE", "category": "spatial", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01623", "english": "My friend is going to Bengaluru today.", "isl_gloss": "TODAY MY FRIEND BENGALURU GO", "category": "time_sov", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00970", "english": "I need to write a letter.", "isl_gloss": "I LETTER WRITE NEED", "category": "infinitive", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01687", "english": "My brother does not help the child.", "isl_gloss": "MY BROTHER CHILD HELP NOT [NEG]", "category": "negation", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_00511", "english": "I do not drink coffee.", "isl_gloss": "I COFFEE DRINK NOT [NEG]", "category": "negation", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_01023", "english": "Do I write a book?", "isl_gloss": "I BOOK WRITE [YNQ]", "category": "ynq", "source_type": "synthetic", "non_manual_markers": ["[YNQ]"]}
+{"id": "syn_01407", "english": "The teacher does not help me.", "isl_gloss": "TEACHER I HELP NOT [NEG]", "category": "negation", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_02163", "english": "You do not eat dinner.", "isl_gloss": "YOU DINNER EAT NOT [NEG]", "category": "negation", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_01639", "english": "Does my brother write an email?", "isl_gloss": "MY BROTHER EMAIL WRITE [YNQ]", "category": "ynq", "source_type": "synthetic", "non_manual_markers": ["[YNQ]"]}
+{"id": "syn_00192", "english": "My friend went to Mumbai last week.", "isl_gloss": "PAST WEEK MY FRIEND MUMBAI GO", "category": "time_sov", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01800", "english": "My brother is learning music.", "isl_gloss": "MY BROTHER MUSIC LEARN", "category": "sov_continuous", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01216", "english": "The book is inside the table.", "isl_gloss": "BOOK TABLE INSIDE", "category": "spatial", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01500", "english": "My friend is very busy.", "isl_gloss": "MY FRIEND VERY BUSY", "category": "copula", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02295", "english": "We went to the train station last week.", "isl_gloss": "PAST WEEK WE TRAIN STATION GO", "category": "time_sov", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02271", "english": "We are not ready.", "isl_gloss": "WE READY NOT [NEG]", "category": "copula_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_01594", "english": "The bottle is behind the bag.", "isl_gloss": "BOTTLE BAG BEHIND", "category": "spatial", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02209", "english": "The student cooks dinner.", "isl_gloss": "STUDENT DINNER COOK", "category": "sov_present", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00211", "english": "The teacher is not happy.", "isl_gloss": "TEACHER HAPPY NOT [NEG]", "category": "copula_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_00822", "english": "We bought vegetables.", "isl_gloss": "WE VEGETABLE BUY PAST", "category": "sov_past", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00875", "english": "My mother does not use a mobile phone.", "isl_gloss": "MY MOTHER MOBILE PHONE USE NOT [NEG]", "category": "negation", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_00158", "english": "We will learn Hindi.", "isl_gloss": "WE HINDI LEARN FUTURE", "category": "sov_future", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02224", "english": "The bag is near the box.", "isl_gloss": "BAG BOX NEAR", "category": "spatial", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01807", "english": "Does the teacher clean the room?", "isl_gloss": "TEACHER ROOM CLEAN [YNQ]", "category": "ynq", "source_type": "synthetic", "non_manual_markers": ["[YNQ]"]}
+{"id": "syn_01261", "english": "Does the doctor buy medicine?", "isl_gloss": "DOCTOR MEDICINE BUY [YNQ]", "category": "ynq", "source_type": "synthetic", "non_manual_markers": ["[YNQ]"]}
+{"id": "syn_00498", "english": "My sister is needing money.", "isl_gloss": "MY SISTER MONEY NEED", "category": "sov_continuous", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01012", "english": "They like to buy clothes.", "isl_gloss": "THEY CLOTH BUY LIKE", "category": "infinitive", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00191", "english": "The bag is behind the bag.", "isl_gloss": "BAG BAG BEHIND", "category": "spatial", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00814", "english": "My brother is hungry.", "isl_gloss": "MY BROTHER HUNGRY", "category": "copula", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01794", "english": "The doctor is thirsty.", "isl_gloss": "DOCTOR THIRSTY", "category": "copula", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02109", "english": "They will clean the table.", "isl_gloss": "THEY TABLE CLEAN FUTURE", "category": "sov_future", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02153", "english": "We use a mobile phone.", "isl_gloss": "WE MOBILE PHONE USE", "category": "sov_present", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02326", "english": "He is late.", "isl_gloss": "HE LATE", "category": "copula", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01621", "english": "She watches a movie.", "isl_gloss": "SHE MOVIE WATCH", "category": "sov_present", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00062", "english": "Please read a book.", "isl_gloss": "PLEASE BOOK READ [IMP]", "category": "imperative", "source_type": "synthetic", "non_manual_markers": ["[IMP]"]}
+{"id": "syn_01356", "english": "The cat is behind the chair.", "isl_gloss": "CAT CHAIR BEHIND", "category": "spatial", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00300", "english": "My father is late.", "isl_gloss": "MY FATHER LATE", "category": "copula", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02036", "english": "I cannot buy clothes.", "isl_gloss": "I CLOTH BUY CAN NOT [NEG]", "category": "modal_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_01915", "english": "I open the book.", "isl_gloss": "I BOOK OPEN", "category": "sov_present", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00397", "english": "She is cooking dinner.", "isl_gloss": "SHE DINNER COOK", "category": "sov_continuous", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02199", "english": "Do they eat rice?", "isl_gloss": "THEY RICE EAT [YNQ]", "category": "ynq", "source_type": "synthetic", "non_manual_markers": ["[YNQ]"]}
+{"id": "syn_01666", "english": "What is she buying?", "isl_gloss": "SHE BUY WHAT [WH]", "category": "wh_question", "source_type": "synthetic", "non_manual_markers": ["[WH]"]}
+{"id": "syn_01686", "english": "My friend cannot eat bread.", "isl_gloss": "MY FRIEND BREAD EAT CAN NOT [NEG]", "category": "modal_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_01202", "english": "The cat is on the room.", "isl_gloss": "CAT ROOM ON", "category": "spatial", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00845", "english": "My friend can eat bread.", "isl_gloss": "MY FRIEND BREAD EAT CAN", "category": "modal", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00289", "english": "He can write an email.", "isl_gloss": "HE EMAIL WRITE CAN", "category": "modal", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01758", "english": "You are opening the door.", "isl_gloss": "YOU DOOR OPEN", "category": "sov_continuous", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01902", "english": "The cat is near the box.", "isl_gloss": "CAT BOX NEAR", "category": "spatial", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01763", "english": "She goes to school every day.", "isl_gloss": "EVERYDAY SHE SCHOOL GO", "category": "time_sov", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_02273", "english": "We can read the newspaper.", "isl_gloss": "WE NEWSPAPER READ CAN", "category": "modal", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00809", "english": "My brother drinks juice.", "isl_gloss": "MY BROTHER JUICE DRINK", "category": "sov_present", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00261", "english": "My sister does not buy clothes.", "isl_gloss": "MY SISTER CLOTH BUY NOT [NEG]", "category": "negation", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_01482", "english": "The cat is near the table.", "isl_gloss": "CAT TABLE NEAR", "category": "spatial", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00930", "english": "You cannot cook food.", "isl_gloss": "YOU FOOD COOK CAN NOT [NEG]", "category": "modal_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_00298", "english": "Where is home?", "isl_gloss": "HOME WHERE [WH]", "category": "wh_question", "source_type": "synthetic", "non_manual_markers": ["[WH]"]}
+{"id": "syn_00709", "english": "We will close the door.", "isl_gloss": "WE DOOR CLOSE FUTURE", "category": "sov_future", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01047", "english": "The teacher buys vegetables.", "isl_gloss": "TEACHER VEGETABLE BUY", "category": "sov_present", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00244", "english": "They can read the newspaper.", "isl_gloss": "THEY NEWSPAPER READ CAN", "category": "modal", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01702", "english": "My sister is learning English.", "isl_gloss": "MY SISTER ENGLISH LEARN", "category": "sov_continuous", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_01765", "english": "Does my sister eat dinner?", "isl_gloss": "MY SISTER DINNER EAT [YNQ]", "category": "ynq", "source_type": "synthetic", "non_manual_markers": ["[YNQ]"]}
+{"id": "syn_00080", "english": "My brother cannot read a letter.", "isl_gloss": "MY BROTHER LETTER READ CAN NOT [NEG]", "category": "modal_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_01872", "english": "The doctor bought a phone.", "isl_gloss": "DOCTOR PHONE BUY PAST", "category": "sov_past", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00489", "english": "We will go to college tomorrow.", "isl_gloss": "TOMORROW WE COLLEGE GO", "category": "time_sov", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00332", "english": "Please buy vegetables.", "isl_gloss": "PLEASE VEGETABLE BUY [IMP]", "category": "imperative", "source_type": "synthetic", "non_manual_markers": ["[IMP]"]}
+{"id": "syn_00812", "english": "Where does she study?", "isl_gloss": "SHE STUDY WHERE [WH]", "category": "wh_question", "source_type": "synthetic", "non_manual_markers": ["[WH]"]}
+{"id": "syn_01963", "english": "My father is not early.", "isl_gloss": "MY FATHER EARLY NOT [NEG]", "category": "copula_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_01328", "english": "The cat is near the chair.", "isl_gloss": "CAT CHAIR NEAR", "category": "spatial", "source_type": "synthetic", "non_manual_markers": []}
+{"id": "syn_00141", "english": "My sister does not need water.", "isl_gloss": "MY SISTER WATER NEED NOT [NEG]", "category": "negation", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_01123", "english": "He is not ready.", "isl_gloss": "HE READY NOT [NEG]", "category": "copula_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
+{"id": "syn_02316", "english": "You cannot watch a movie.", "isl_gloss": "YOU MOVIE WATCH CAN NOT [NEG]", "category": "modal_neg", "source_type": "synthetic", "non_manual_markers": ["[NEG]"]}
